@@ -28,8 +28,8 @@ test_loss, test_acc = model.evaluate(x_test, y_test)
 
 print(f"Test accuracy: {test_acc}")
 predictions = model.predict(x_test)
-plt.imshow(x_test[0], cmap=plt.cm.binary)
+plt.imshow(x_test[1], cmap=plt.cm.binary)
 
-plt.title(f"Predicted: {predictions[0].argmax()}")
+plt.title(f"Predicted: {predictions[1].argmax()}")
 
 plt.show()
