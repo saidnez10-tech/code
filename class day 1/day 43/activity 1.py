@@ -1,0 +1,10 @@
+import cv2
+
+print(cv2.__version__)
+image = cv2.imread("C:/Users/User/Downloads/images.jpg")
+cv2.namedWindow('Loaded Image', cv2.WINDOW_NORMAL)
+cv2.resizeWindow('Loaded Image', 800, 800)
+cv2.imshow('Loaded Image', image)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+print(f"Image Dimensions: {image.shape}")
